@@ -1,5 +1,5 @@
 ### Purpose: 
-find route from current agent to goal and set prefVelocity.
+Find route from current agent position to goal position and set prefVelocity.
 
 ### Location: 
 `<project_dir>/TacticComponent/ITacticComponent.h`
