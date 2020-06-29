@@ -17,4 +17,5 @@ Navigation graph main class. Holds data of nodes and edges. Also responsible for
 | GetOutEdges | Returns an array of NavGraphEdges that point away from the node specified by id. |
 | GetInEdges | Returns an array of NavGraphEdges that point towards the node specified by id. |
 | GetOutNeighbours | Returns an array of NavGraphNodes that can be reached from current node. |
-| GetOutNeighbours | Returns an array of NavGraphNodes that can be reached from current node. |
+| GetInNeighbours| Returns an array of NavGraphNodes from which current node can be reached. |
+| GetAllNodes | Returns an array of all NavGraphNodes in NavGraph. |
