@@ -12,6 +12,8 @@ On a high level, library consists of 6 main components:
 - [Operational Components](https://github.com/itmo-escience/FusionCrowd/wiki/Operational-Components)
 - [Export](https://github.com/itmo-escience/FusionCrowd/wiki/Export)
 
+![](blob:https://ivlitmo.atlassian.net/bd6fa12a-b68f-453c-a3c9-6c322936786c#media-blob-url=true&id=02a2c086-8d0a-444b-b314-69ada74b8113&contextId=37289985&collection=contentId-37289985)
+
 Simulator controls the [simulation loop](https://github.com/itmo-escience/FusionCrowd/wiki/Fusion-Crowd#simulation-loop) and routes the control flow across components.
 
 ## Solution structure
