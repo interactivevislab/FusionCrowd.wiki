@@ -10,4 +10,5 @@
 - [Operational Components](https://github.com/itmo-escience/FusionCrowd/wiki/Operational-Components)
 - [Agent](https://github.com/itmo-escience/FusionCrowd/wiki/Agent)
 - [Groups](https://github.com/itmo-escience/FusionCrowd/wiki/Groups)
+
 [TestFusionCrowd](https://github.com/itmo-escience/FusionCrowd/wiki/TestFusionCrowd)
