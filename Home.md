@@ -5,14 +5,14 @@ FusionCrowd is a library for multi-agent pedestrian and transport simulations.
 ## High-level architecture
 
 On a high level, library consists of 6 main components:
-- Simulator 
-- Navigation System 
-- Strategy components 
-- Tactic Components 
-- Operational components 
-- Export 
+- [Simulator](https://github.com/itmo-escience/FusionCrowd/wiki/Simulator)
+- [Navigation System](https://github.com/itmo-escience/FusionCrowd/wiki/Navigation-System)
+- [Strategy Components](https://github.com/itmo-escience/FusionCrowd/wiki/Strategy-Components)
+- [Tactic Components](https://github.com/itmo-escience/FusionCrowd/wiki/Tactic-Components)
+- [Operational Components](https://github.com/itmo-escience/FusionCrowd/wiki/Operational-Components)
+- [Export](https://github.com/itmo-escience/FusionCrowd/wiki/Export)
 
-Simulator controls the simulation loop and routes the control flow across components.
+Simulator controls the [simulation loop](https://github.com/itmo-escience/FusionCrowd/wiki/Fusion-Crowd#simulation-loop) and routes the control flow across components.
 
 ## Solution structure
 https://github.com/itmo-escience/FusionCrowd
@@ -20,8 +20,8 @@ https://github.com/itmo-escience/FusionCrowd
 This solution requires Windows SDK 10.0.17763.0 and Visual Studio 2017 or later.
 
 Solution consists of three main projects:
-- FusionCrowd  – this is the library itself
-- TestFusionCrowd  – this project contains examples with some simple infrastructure for running them.
+- [FusionCrowd](https://github.com/itmo-escience/FusionCrowd/wiki/Fusion-Crowd)  – this is the library itself
+- [TestFusionCrowd](https://github.com/itmo-escience/FusionCrowd/wiki/TestFusionCrowd)  – this project contains examples with some simple infrastructure for running them.
 - UnitTest – an attempt to test the library, contains a few tests using Microsoft Unit Testing Framework for C++
 
 There also are two projects (FusionCrowdClient and FusionCrowdServer) in abandoned state.
