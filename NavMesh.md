@@ -2,7 +2,7 @@ Navigation mesh is a set of polygons – NavMeshNodes – which have mutual edge
 
 QuadTree is an utility class, helping to resolve requests like “all nodes crossing this box” in O(log N).
 
-
+![](https://raw.githubusercontent.com/itmo-escience/FusionCrowd/master/Documentation/NavMesh_1.png)
 
 ## NavMesh
 ### Location: 
