@@ -4,7 +4,7 @@ Most components can be found at `<project_folder>/Navigation/`
 
 
 ## Update
-At each simulation step, Simulator calls the `Update(timeStep)` method. Navigation System updates current position, velocity and orientation of each agent and calculates neighbors for all agents afterwards.
+At each simulation step, [Simulator](https://github.com/itmo-escience/FusionCrowd/wiki/Simulator) calls the `Update(timeStep)` method. Navigation System updates current position, velocity and orientation of each agent and calculates neighbors for all agents afterwards.
 
 
 ## AgentSpatialInfo
