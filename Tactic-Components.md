@@ -1,5 +1,5 @@
 ### Purpose: 
-Find route from current agent position to goal position and set prefVelocity.
+Find route from current agent position to goal position and set [prefVelocity](https://github.com/itmo-escience/FusionCrowd/wiki/Agent#preferred-velocity).
 
 ### Location: 
 `<project_dir>/TacticComponent/ITacticComponent.h`
@@ -19,14 +19,14 @@ Find route from current agent position to goal position and set prefVelocity.
 `<project_dir>/TacticComponent/NavMesh/NavMeshComponent.h`
 
 ### Description: 
-Constructs agent routes on NavMesh. Uses funnel search algorithm to smooth path across mesh nodes (Efficient Triangulation-Based Pathfinding).
+Constructs agent routes on [NavMesh](https://github.com/itmo-escience/FusionCrowd/wiki/NavMesh). Uses funnel search algorithm to smooth path across mesh nodes ([Efficient Triangulation-Based Pathfinding](https://www.aaai.org/Papers/AAAI/2006/AAAI06-148.pdf)).
 
 ## NavGraph Component
 ### Location: 
 `<project_dir>/TacticComponent/NavGraph/NavGraphComponent.h`
 
 ### Description: 
-Constructs agent routes on NavGraph.
+Constructs agent routes on [NavGraph](https://github.com/itmo-escience/FusionCrowd/wiki/NavGraph).
 
 
 ## External Control
