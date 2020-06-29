@@ -22,4 +22,5 @@ There are several components that are available for simulation:
 - PedVO - `<project_dir>/OperationComponent/PedVOComponent.h`
 - Switching - `<project_dir>/OperationComponent/SwitchingComponent.h`
 - Bicycle - `<project_dir>/OperationComponent/bicycleComponent.h`
-- Bicycle - `<project_dir>/OperationComponent/bicycleComponent.h`
+- GCF - `<project_dir>/OperationComponent/GCFComponent.h`
+- Strict- `<project_dir>/OperationComponent/StrictComponent.h`
