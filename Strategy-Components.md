@@ -2,7 +2,7 @@
 `<project_dir>/Export/IStrategyComponent.h`
 
 ### Description: 
-The top level agent “thinking”. Makes decisions on where to go and when through setting agent goals.
+The top level agent “thinking”. Makes decisions on where to go and when through setting agent [goals](https://github.com/itmo-escience/FusionCrowd/wiki/Agent#goal).
 
 
 ## FSM
